@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "notes": "نسخة تجريبية لفحص التحديث من داخل التطبيق",
-  "apk": "https://raw.githubusercontent.com/Qs710/lisan-releases/main/lisan.apk",
-  "sha256": "4576116fa11bdc9c34acf92129cb1f11746630028cda56f771a2f6116d09103e"
+  "versionCode": 7,
+  "versionName": "1.6",
+  "notes": "تدريب نطق للكلمة والمثال بثلاث محاولات، وعدّاد أخطاء، والنجاح من 70%",
+  "apk": "https://raw.githubusercontent.com/Qs710/lisan-releases/main/lisan-7.apk",
+  "sha256": "fb4f5e4c7114dd94f57cf303ad4127c70575817e843edf0d4f6d0aa2f86dddcf"
 }
