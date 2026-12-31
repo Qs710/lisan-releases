@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "notes": "نسخة التحديث التلقائي",
+  "versionCode": 6,
+  "versionName": "1.5",
+  "notes": "نسخة تجريبية لفحص التحديث من داخل التطبيق",
   "apk": "https://raw.githubusercontent.com/Qs710/lisan-releases/main/lisan.apk",
-  "sha256": "d3683f6c7b89d45b61e02f74759169160bfd3cd13c0ca75f05ac8e5c8801f451"
+  "sha256": "4576116fa11bdc9c34acf92129cb1f11746630028cda56f771a2f6116d09103e"
 }
